@@ -1,0 +1,42 @@
+Vitamin C Serum,Garnier,300,1000,France
+
+Skin Cleanser,Cetaphil,209,300,Switzerland
+
+Sunscreen,Aqualogica,291,700,India
+
+Softskin Lotion,Dove,5,300,USA
+
+Face Wash,Himalaya,197,120,India
+
+Night Cream,Olay,301,500,Germany
+
+Hair Serum,Loreal,5,350,France
+
+Face Pack,Biotique,151,150,India
+
+Lip Balm,Nivea,143,90,Germany
+
+Moisturizer,Neutrogena,165,450,USA
+
+Aloe Gel,Patanjali,2,60,India
+
+Body Lotion,Parachute,5,900,India
+
+Eye Cream,The Ordinary,5,650,Canada
+
+Toner,Ponds,116,600,India
+
+Shampoo,Clinic Plus,171,110,India
+
+cream,cetaphil,106,1400,nepal
+
+cleanser,cetaphil,201,900,nepal
+
+borolin,cetaphil,101,500,India
+
+vaslin,cetaphil,1,730,nepal
+
+soft lotion,prayas,291,300,nepal
+
+Baby lotion,jonshon,6,550,USA
+
